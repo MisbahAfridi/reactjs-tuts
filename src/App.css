@@ -6,7 +6,13 @@
   height: 40vmin;
   pointer-events: none;
 }
-
+span{
+  padding: 5px;
+  background-color: #61dafb;
+  font-size: 20px;
+  color: #fff;
+  line-height: 50px;
+}
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
     animation: App-logo-spin infinite 20s linear;
