@@ -12,8 +12,8 @@ import {Button,Table} from 'react-bootstrap'
 import Cols from './Cols';
 
 function App(){
-  // let data ="Misbah Afridi"
-  // const students=['Afridi','Misbah','Saad','Zaid']
+   let data ="Misbah Afridi"
+   const students=['Afridi','Misbah','Saad','Zaid']
   // const students = [{id:1,name:'misbah',email:'afidi@gmail.com',phoneNo:'03'},
   //   {id:2,name:'afridi',email:'afridi@gmail.com',phoneNo:'0339'},
   //   {id:3,name:'saad',email:'afr@gmail.com',phoneNo:'032'},
